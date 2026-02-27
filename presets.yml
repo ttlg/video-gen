@@ -1,0 +1,21 @@
+shorts-kling:
+  provider: fal
+  model: fal-ai/kling-video/v3/standard/text-to-video
+  duration: 5
+  aspect_ratio: "9:16"
+  generate_audio: true
+
+landscape-kling:
+  provider: fal
+  model: fal-ai/kling-video/v3/standard/text-to-video
+  duration: 5
+  aspect_ratio: "16:9"
+  generate_audio: true
+
+veo-fast:
+  provider: veo
+  model: veo-3.1-fast-generate-001
+  duration: 4
+  aspect_ratio: "16:9"
+  resolution: 720p
+  sample_count: 1
